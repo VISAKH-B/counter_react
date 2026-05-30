@@ -1,0 +1,132 @@
+.app-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 440px;
+  padding: 32px;
+  box-sizing: border-box;
+  text-align: center;
+  margin: auto;       
+}
+
+/* Structural splits inside the card */
+.card-segment {
+  display: flex;
+  flex-direction: column;
+}
+
+.segment-label {
+  font-family: var(--sans);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.card-divider {
+  border: 0;
+  height: 1px;
+  background-color: var(--border);
+  margin: 28px 0;
+}
+
+
+.counter-display {
+  margin: 0 0 16px 0;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: var(--text-h);
+  font-family: var(--sans);
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+
+  &:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-bg);
+  }
+}
+
+/* Text Result Responses */
+.result-text {
+  margin: 12px 0 0 0;
+  font-size: 15px;
+  color: var(--text);
+  word-break: break-all;
+  
+  span {
+    color: var(--text-h);
+    font-weight: 500;
+    font-family: var(--mono);
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+
+  &.empty {
+    font-style: italic;
+    opacity: 0.6;
+    font-size: 14px;
+  }
+ #center {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important; /* Vertically centers the card */
+  align-items: center !important;     /* Horizontally centers the card */
+  min-height: calc(100svh - 88px) !important; /* Subtracts your spacer height */
+  width: 100%;
+  box-sizing: border-box;
+}
+/* Optional tweak: makes sure buttons center nicely if text-align is center */
+.button-group {
+  display: flex;
+  gap: 12px;
+  justify-content: center; /* Centers buttons horizontally */
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.btn-primary, .btn-secondary {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-primary {
+  color: #fff;
+  background: var(--accent);
+  border: 1px solid transparent;
+
+  &:hover {
+    opacity: 0.9;
+    box-shadow: 0 0 12px var(--accent-border);
+  }
+}
+.btn-secondary {
+  color: var(--text-h);
+  background: var(--social-bg);
+  border: 1px solid var(--border);
+
+  &:hover {
+    background: var(--code-bg);
+    border-color: var(--text);
+  }
+}
+
+}
